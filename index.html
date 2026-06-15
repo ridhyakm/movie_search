@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlickFinder Pro | Ultimate Movie Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <i class="fa-solid fa-clapperboard"></i>
+            <h1>FlickFinder <span class="badge">Pro</span></h1>
+        </div>
+        <div class="header-controls">
+            <button id="view-favorites-btn" class="control-btn" title="View Favorites">
+                <i class="fa-solid fa-heart"></i> <span id="fav-count">0</span>
+            </button>
+            <button id="theme-toggle" class="control-btn" aria-label="Toggle Theme">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="search-container">
+            <h2>Find Your Next Favorite Movie</h2>
+            <form id="search-form">
+                <div class="search-box">
+                    <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                    <input type="text" id="search-input" placeholder="Search movies, series, anime..." required>
+                    <button type="submit" id="search-btn">Search</button>
+                </div>
+            </form>
+
+            <div class="filter-container">
+                <button class="filter-btn active" data-type="all">All</button>
+                <button class="filter-btn" data-type="movie">Movies</button>
+                <button class="filter-btn" data-type="series">TV Shows</button>
+            </div>
+        </section>
+
+        <div id="status-container" class="hidden">
+            <div class="spinner"></div>
+            <p id="status-text"></p>
+        </div>
+
+        <section id="movie-grid" class="movie-grid"></section>
+    </main>
+
+    <div id="movie-modal" class="modal hidden">
+        <div class="modal-content">
+            <button class="close-modal">&times;</button>
+            <div id="modal-body">
+                </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 FlickFinder Pro. Powered by OMDb API.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
